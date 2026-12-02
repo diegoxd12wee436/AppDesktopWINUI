@@ -20,17 +20,32 @@ namespace AppDesktopWINUI
         }
 
 
-        private bool Mensaje = false;
-        private void Saludar_Click(object sender, RoutedEventArgs e)
+        
+       
+        private void Click_SayHi(object sender, RoutedEventArgs e)
         {
-            Mensaje = !Mensaje;
-
-            if(Mensaje)
-                TextBlock1.Text = "HOLA DESDE WINUI";
-            else
-            TextBlock1.Text = "HOLAA DESCLICKEE EL BOTON";
+            Mensaje.Text = "HOLA DESDE WINUI";
+        }
+        private void Click_SayBye(object sender, RoutedEventArgs e)
+        {
+            Mensaje.Text = "ADIOS DESDE WINUI";
         }
 
-        
+
+        //ALTERNAR VARIABLE
+        private bool alt = false;
+        private void Click_AlternarMensaje(object sender, RoutedEventArgs e)
+        {
+            alt = !alt;
+            if(alt)
+            {
+                Click_SayHi(sender, e);
+            }
+            else
+            {
+                Click_SayBye(sender, e);
+            }
+        }
+
     }
 }

@@ -39,13 +39,13 @@
             <CheckBox Content="CHeck Bos 2"/>
             
             <!-- Botones-->
-            <Button Content="Boton 1"/>
-            <Button Content="Boton 2"/>
-            <Button Content=" Boton 3"/>
-            
+            <Button Content="Boton 1" Click="Saludar_Click"/>
+            <Button Content="Boton 2" Click="Saludar_Click"/>
+            <Button Content="Boton 3" Click="Saludar_Click"/>
+
         </StackPanel>
-        
-        <TextBlock Grid.Column="1" Text="Bienvenido a la aplicacion de escritorio" FontSize="24" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center"/>x
+
+        <TextBlock Grid.Column="1"  x:Name ="TextBlock1" Text="Bienvenido a la aplicacion de escritorio" FontSize="24" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center"/>
         <!-- comentario -->
     </Grid>
 </Page>

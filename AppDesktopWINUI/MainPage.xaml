@@ -17,6 +17,28 @@
     -->
 
     <Grid>
-        <CheckBox Content="Hola bro" />
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"/>
+         
+            
+            
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="300"/>
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+
+        <StackPanel Grid.Column="0" Spacing="8">
+            <CheckBox Content="Diego hola"/>
+            <CheckBox Content="chech box 1"/>
+            <CheckBox Content="CHeck Bos 2"/>
+            <CheckBox Content="Diego hola"/>
+            <CheckBox Content="chech box 1"/>
+            <CheckBox Content="CHeck Bos 2"/>
+
+        </StackPanel>
+        <!-- comentario -->
     </Grid>
 </Page>

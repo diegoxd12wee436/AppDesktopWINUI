@@ -29,6 +29,7 @@
             MainPage.xaml rather than here so you can use Page features such as
             navigation events and the Loaded lifecycle.
         -->
-        <Frame x:Name="RootFrame" Grid.Row="1" />        
+        <Frame x:Name="RootFrame" Grid.Row="1" />
+        
     </Grid>
 </Window>

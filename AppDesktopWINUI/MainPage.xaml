@@ -37,8 +37,15 @@
             <CheckBox Content="Diego hola"/>
             <CheckBox Content="chech box 1"/>
             <CheckBox Content="CHeck Bos 2"/>
-
+            
+            <!-- Botones-->
+            <Button Content="Boton 1"/>
+            <Button Content="Boton 2"/>
+            <Button Content=" Boton 3"/>
+            
         </StackPanel>
+        
+        <TextBlock Grid.Column="1" Text="Bienvenido a la aplicacion de escritorio" FontSize="24" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center"/>x
         <!-- comentario -->
     </Grid>
 </Page>

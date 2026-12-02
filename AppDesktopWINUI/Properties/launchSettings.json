@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "AppDesktopWINUI (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "AppDesktopWINUI (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

@@ -4,6 +4,7 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
+  <Project Path="AppDesktopWINUI.Domain/AppDesktopWINUI.Domain.csproj" Id="4de2d1f1-5809-44d2-b11d-bf26a92c185f" />
   <Project Path="AppDesktopWINUI/AppDesktopWINUI.csproj">
     <Platform Solution="*|ARM64" Project="ARM64" />
     <Platform Solution="*|x64" Project="x64" />

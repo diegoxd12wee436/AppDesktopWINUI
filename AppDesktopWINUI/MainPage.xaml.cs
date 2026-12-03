@@ -33,11 +33,11 @@ namespace AppDesktopWINUI
 
 
         //ALTERNAR VARIABLE
-        private bool alt = false;
+        private bool MostrandoSaludo= false;
         private void Click_AlternarMensaje(object sender, RoutedEventArgs e)
         {
-            alt = !alt;
-            if(alt)
+            MostrandoSaludo = !MostrandoSaludo;
+            if(MostrandoSaludo)
             {
                 Click_SayHi(sender, e);
             }

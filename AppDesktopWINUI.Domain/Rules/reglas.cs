@@ -7,6 +7,18 @@ namespace AppDesktopWINUI.Domain.Rules
     public class Reglas
     {
 
+        public (bool,string) NombreValido(string nombre)
+        {
+            if(string.IsNullOrEmpty(nombre) || nombre.Length < 3)
+            {
+                return (false, "Nombre Invalido");
+            }
+            else
+            {
+                return (true, "Bienvenido " + nombre + "!");
+            }
+        }
+
 
     }
 }

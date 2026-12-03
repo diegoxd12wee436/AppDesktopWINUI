@@ -1,5 +1,6 @@
 using Microsoft.UI.Xaml.Controls;
 using Microsoft.UI.Xaml;
+using AppDesktopWINUI.Domain.Rules;
 
 // To learn more about WinUI, the WinUI project structure,
 // and more about our project templates, see: http://aka.ms/winui-project-info.
@@ -45,6 +46,17 @@ namespace AppDesktopWINUI
             {
                 Click_SayBye(sender, e);
             }
+        }
+
+
+        //evento click para el name
+
+        Reglas r = new Reglas();
+
+        private void Validar_Click(object sender ,RoutedEventArgs e)
+        {
+            var (esvalido, mensaje) = r.NombreValido(txtInput.Text);
+            Mensaje.Text = mensaje;
         }
 
     }

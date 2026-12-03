@@ -4,8 +4,10 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
+  <Project Path="AppDesktopWINUI.Application/AppDesktopWINUI.Application.csproj" Id="773d0ce6-832b-4000-9f04-83926a5d7413" />
   <Project Path="AppDesktopWINUI.Domain/AppDesktopWINUI.Domain.csproj" Id="4de2d1f1-5809-44d2-b11d-bf26a92c185f" />
-  <Project Path="AppDesktopWINUI/AppDesktopWINUI.csproj">
+  <Project Path="AppDesktopWINUI.Infrastructure/AppDesktopWINUI.Infrastructure.csproj" Id="9b548cd4-06c9-446d-9ce5-af1fcdedf372" />
+  <Project Path="AppDesktopWINUI/AppDesktopWINUI.Presentation.csproj">
     <Platform Solution="*|ARM64" Project="ARM64" />
     <Platform Solution="*|x64" Project="x64" />
     <Platform Solution="*|x86" Project="x86" />

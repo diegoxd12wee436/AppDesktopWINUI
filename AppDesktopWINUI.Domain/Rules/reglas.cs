@@ -9,7 +9,7 @@ namespace AppDesktopWINUI.Domain.Rules
 
         public (bool,string) NombreValido(string nombre)
         {
-            if(string.IsNullOrEmpty(nombre) || nombre.Length < 3)
+            if(string.IsNullOrWhiteSpace(nombre) || nombre.Length < 3)
             {
                 return (false, "Nombre Invalido");
             }

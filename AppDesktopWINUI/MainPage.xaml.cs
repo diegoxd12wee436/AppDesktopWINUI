@@ -55,8 +55,11 @@ namespace AppDesktopWINUI
 
         private void Validar_Click(object sender ,RoutedEventArgs e)
         {
-            var (esvalido, mensaje) = r.NombreValido(txtInput.Text);
+            var (esvalido, mensaje) = r.NombreValido(txtInput.Text) ;
             Mensaje.Text = mensaje;
+            
+
+
         }
 
     }
